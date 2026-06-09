@@ -5,7 +5,10 @@ sub2 = int(input("Enter Subject 2 Marks: "))
 sub3 = int(input("Enter Subject 3 Marks: "))
 
 total = sub1 + sub2 + sub3
-
+if percentage >= 75:
+    distinction = "Yes"
+else:
+    distinction = "No"
 percentage = total / 3
 if percentage >= 90:
     grade = "A+"
@@ -26,3 +29,4 @@ print("Total Marks:", total)
 print("Percentage:", percentage)
 print("Grade:", grade)
 print("Result:", result)
+print("Distinction:", distinction)

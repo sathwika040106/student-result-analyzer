@@ -17,8 +17,12 @@ elif percentage >= 60:
     grade = "C"
 else:
     grade = "Fail"
-
+if sub1 >= 35 and sub2 >= 35 and sub3 >= 35:
+    result = "PASS"
+else:
+    result = "FAIL"
 print("\nStudent Name:", name)
 print("Total Marks:", total)
 print("Percentage:", percentage)
 print("Grade:", grade)
+print("Result:", result)

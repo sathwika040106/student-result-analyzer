@@ -7,7 +7,18 @@ sub3 = int(input("Enter Subject 3 Marks: "))
 total = sub1 + sub2 + sub3
 
 percentage = total / 3
+if percentage >= 90:
+    grade = "A+"
+elif percentage >= 80:
+    grade = "A"
+elif percentage >= 70:
+    grade = "B"
+elif percentage >= 60:
+    grade = "C"
+else:
+    grade = "Fail"
 
 print("\nStudent Name:", name)
 print("Total Marks:", total)
 print("Percentage:", percentage)
+print("Grade:", grade)

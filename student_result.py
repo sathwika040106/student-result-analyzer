@@ -3,7 +3,9 @@ name = input("Enter Student Name: ")
 sub1 = int(input("Enter Subject 1 Marks: "))
 sub2 = int(input("Enter Subject 2 Marks: "))
 sub3 = int(input("Enter Subject 3 Marks: "))
-
+if sub1 > 100 or sub2 > 100 or sub3 > 100:
+    print("Marks cannot be greater than 100")
+    exit()
 total = sub1 + sub2 + sub3
 if percentage >= 75:
     distinction = "Yes"
